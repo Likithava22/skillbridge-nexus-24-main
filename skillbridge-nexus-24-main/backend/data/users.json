@@ -1,0 +1,50 @@
+[
+  {
+    "id": "USR-STU-001",
+    "name": "Aisha Kumar",
+    "email": "student@skillbridge.edu",
+    "password_hash": "$2a$10$lglTeELY/k4mbYRJVl2/jebrzlHYDCGV/UpSvdxe/EDO/PIw/48My",
+    "role": "student",
+    "college_id": "COL-001",
+    "college_name": "Sri Krishna College of Engineering and Technology",
+    "department": "Artificial Intelligence & Data Science",
+    "year_of_study": "IV Year",
+    "registration_no": "717821AIDS104",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aisha"
+  },
+  {
+    "id": "USR-COL-001",
+    "name": "Sri Krishna College of Eng & Tech Admin",
+    "email": "college@skillbridge.edu",
+    "password_hash": "$2a$10$lglTeELY/k4mbYRJVl2/jebrzlHYDCGV/UpSvdxe/EDO/PIw/48My",
+    "role": "college",
+    "college_id": "COL-001",
+    "college_name": "Sri Krishna College of Engineering and Technology",
+    "department": "Dean - Industry Relations & Placement Cell",
+    "designation": "Head of Placement & Training",
+    "avatar": "https://api.dicebear.com/7.x/identicon/svg?seed=SKCET"
+  },
+  {
+    "id": "USR-IND-001",
+    "name": "TechCorp Talent Lead",
+    "email": "industry@skillbridge.edu",
+    "password_hash": "$2a$10$lglTeELY/k4mbYRJVl2/jebrzlHYDCGV/UpSvdxe/EDO/PIw/48My",
+    "role": "industry",
+    "company_id": "OPP-001",
+    "company_name": "TechCorp Global Labs",
+    "designation": "Director - University Relations & Talent Acquisition",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=TechCorp"
+  },
+  {
+    "id": "USR-ACA-001",
+    "name": "Dr. Sharma - AI Faculty",
+    "email": "academia@skillbridge.edu",
+    "password_hash": "$2a$10$lglTeELY/k4mbYRJVl2/jebrzlHYDCGV/UpSvdxe/EDO/PIw/48My",
+    "role": "academia",
+    "college_id": "COL-001",
+    "college_name": "Sri Krishna College of Engineering and Technology",
+    "department": "Department of Artificial Intelligence & Data Science",
+    "designation": "Professor & Principal Investigator - AI Center of Excellence",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=DrSharma"
+  }
+]

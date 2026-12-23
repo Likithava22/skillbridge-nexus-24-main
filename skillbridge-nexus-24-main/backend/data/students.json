@@ -1,0 +1,220 @@
+[
+  {
+    "id": "s1",
+    "name": "Ananya Rao",
+    "email": "ananya.rao@college.edu",
+    "degree": "B.Tech CSE",
+    "year": "3rd Year",
+    "cgpa": 8.6,
+    "careerInterest": "Machine Learning, Cloud Infrastructure",
+    "skills": {
+      "Python": 82,
+      "SQL": 70,
+      "Data Structures": 75,
+      "React": 60,
+      "Cloud (AWS)": 35,
+      "Communication": 78,
+      "ML Fundamentals": 66,
+      "Git/CI-CD": 55,
+      "Problem Solving": 80,
+      "UI Design": 40
+    },
+    "evidence": {},
+    "verified": {
+      "Python": 95,
+      "Communication": 85
+    },
+    "coding": {
+      "Python": {
+        "percentage": 95,
+        "completedAt": "23/9/2026",
+        "questions": []
+      }
+    },
+    "pin": "1234",
+    "certificates": [],
+    "assignments": {
+      "Python": {
+        "score": 9,
+        "total": 10,
+        "percentage": 90,
+        "completedAt": "23/9/2026"
+      },
+      "Communication": {
+        "score": 85,
+        "total": 100,
+        "percentage": 85,
+        "completedAt": "23/9/2026",
+        "mode": "voice",
+        "channel": "voice/typed",
+        "transcripts": [],
+        "prompts": []
+      }
+    },
+    "resumeFile": null,
+    "resumeUrl": null,
+    "sources": [
+      "Capstone: Fraud-detection ML pipeline",
+      "NPTEL: Cloud Computing (in progress)",
+      "Hackathon — Smart Attendance App",
+      "DSA coursework, Sem 3–4"
+    ],
+    "internships": [
+      {
+        "company": "Nimbus Analytics",
+        "role": "Data Science Intern",
+        "status": "ongoing",
+        "applied": "Jun 2026"
+      },
+      {
+        "company": "Corestack",
+        "role": "Backend Intern",
+        "status": "completed",
+        "applied": "Jan 2026",
+        "feedback": "Strong on SQL, needs more system-design exposure."
+      },
+      {
+        "company": "Vertexa",
+        "role": "ML Intern",
+        "status": "shortlisted",
+        "applied": "Aug 2026"
+      },
+      {
+        "company": "Loopline",
+        "role": "Frontend Intern",
+        "status": "rejected",
+        "applied": "Mar 2026"
+      },
+      {
+        "company": "Google",
+        "role": "SWE Intern",
+        "status": "applied",
+        "applied": "Today"
+      }
+    ],
+    "college": {
+      "id": "COL-ENG-001",
+      "name": "College of Engineering, Guindy (CEG)",
+      "district": "Chennai",
+      "city": "Chennai",
+      "category": "Engineering",
+      "type": "Constituent",
+      "affiliation": "Anna University constituent college"
+    }
+  },
+  {
+    "id": "s2",
+    "name": "Rohan Mehta",
+    "email": "rohan.mehta@college.edu",
+    "degree": "B.Tech IT",
+    "year": "4th Year",
+    "cgpa": 7.6,
+    "careerInterest": "Frontend Engineering, Design Systems",
+    "skills": {
+      "Python": 55,
+      "SQL": 60,
+      "Data Structures": 58,
+      "React": 85,
+      "Cloud (AWS)": 50,
+      "Communication": 65,
+      "ML Fundamentals": 30,
+      "Git/CI-CD": 72,
+      "Problem Solving": 62,
+      "UI Design": 80
+    },
+    "evidence": {},
+    "verified": {},
+    "coding": {},
+    "pin": "1234",
+    "certificates": [],
+    "assignments": {},
+    "resumeFile": null,
+    "resumeUrl": null,
+    "sources": [
+      "Internship: Frontend @ Loopline",
+      "Freelance — restaurant booking UI",
+      "Coursera: Advanced React Patterns"
+    ],
+    "internships": [
+      {
+        "company": "Loopline",
+        "role": "Frontend Intern",
+        "status": "completed",
+        "applied": "Feb 2026",
+        "feedback": "Excellent component architecture; ready for a full role."
+      },
+      {
+        "company": "Studio North",
+        "role": "Product Design Intern",
+        "status": "applied",
+        "applied": "Aug 2026"
+      }
+    ],
+    "college": {
+      "id": "COL-ENG-006",
+      "name": "PSG College of Technology",
+      "district": "Coimbatore",
+      "city": "Coimbatore",
+      "category": "Engineering",
+      "type": "Affiliated",
+      "affiliation": "Affiliated to Anna University"
+    }
+  },
+  {
+    "id": "s3",
+    "name": "Fathima K.",
+    "email": "fathima.k@college.edu",
+    "degree": "B.Sc Data Science",
+    "year": "3rd Year",
+    "cgpa": 9.1,
+    "careerInterest": "Natural Language Processing, Research",
+    "skills": {
+      "Python": 90,
+      "SQL": 85,
+      "Data Structures": 70,
+      "React": 20,
+      "Cloud (AWS)": 60,
+      "Communication": 72,
+      "ML Fundamentals": 88,
+      "Git/CI-CD": 58,
+      "Problem Solving": 85,
+      "UI Design": 25
+    },
+    "evidence": {},
+    "verified": {},
+    "coding": {},
+    "pin": "1234",
+    "certificates": [],
+    "assignments": {},
+    "resumeFile": null,
+    "resumeUrl": null,
+    "sources": [
+      "Research project: NLP for regional languages",
+      "Kaggle competitions — top 8%",
+      "TA for Intro to ML course"
+    ],
+    "internships": [
+      {
+        "company": "Vertexa",
+        "role": "ML Intern",
+        "status": "selected",
+        "applied": "Jul 2026"
+      },
+      {
+        "company": "Nimbus Analytics",
+        "role": "Data Science Intern",
+        "status": "shortlisted",
+        "applied": "Jul 2026"
+      }
+    ],
+    "college": {
+      "id": "COL-ENG-009",
+      "name": "Sri Krishna College of Engineering and Technology",
+      "district": "Coimbatore",
+      "city": "Coimbatore",
+      "category": "Engineering",
+      "type": "Affiliated",
+      "affiliation": "Affiliated to Anna University"
+    }
+  }
+]

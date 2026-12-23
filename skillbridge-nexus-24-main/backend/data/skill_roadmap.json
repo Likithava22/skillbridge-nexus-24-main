@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ROADMAP-01",
+    "skill_area": "Core programming",
+    "why_it_matters": "C, Python, and basic Java/DSA — most MNCs test this regardless of branch",
+    "how_to_build": "NPTEL/Coursera DSA course + 100 LeetCode/GFG problems",
+    "suggested_timeline": "1-3 months"
+  },
+  {
+    "id": "ROADMAP-02",
+    "skill_area": "Embedded systems & digital electronics",
+    "why_it_matters": "Directly relevant to core electronics/semiconductor roles (Intel, Qualcomm, NVIDIA, Bosch, Texas Instruments)",
+    "how_to_build": "Embedded C, microcontroller (Arduino/STM32) project",
+    "suggested_timeline": "2-3 months"
+  },
+  {
+    "id": "ROADMAP-03",
+    "skill_area": "VLSI / chip design basics",
+    "why_it_matters": "Needed for semiconductor design roles",
+    "how_to_build": "Verilog/VHDL course, EDA tool exposure (Cadence/Synopsys basics)",
+    "suggested_timeline": "3-4 months"
+  },
+  {
+    "id": "ROADMAP-04",
+    "skill_area": "Signals & communication systems depth",
+    "why_it_matters": "Core for telecom/networking companies (Cisco, Samsung, Qualcomm)",
+    "how_to_build": "Revise coursework + 1 mini-project (e.g., signal processing in MATLAB/Python)",
+    "suggested_timeline": "1-2 months"
+  },
+  {
+    "id": "ROADMAP-05",
+    "skill_area": "SQL & database basics",
+    "why_it_matters": "Required across almost all IT-services and product companies",
+    "how_to_build": "Basic SQL course + practice queries",
+    "suggested_timeline": "2-4 weeks"
+  },
+  {
+    "id": "ROADMAP-06",
+    "skill_area": "Communication & aptitude",
+    "why_it_matters": "Screened in every company's selection process (aptitude test + HR round)",
+    "how_to_build": "Group discussion practice, mock interviews, quantitative aptitude practice",
+    "suggested_timeline": "Ongoing, 1-2 months focused prep"
+  },
+  {
+    "id": "ROADMAP-07",
+    "skill_area": "Cloud fundamentals (optional but valuable)",
+    "why_it_matters": "Increasingly asked even for hardware-adjacent roles",
+    "how_to_build": "AWS/Azure fundamentals free certification",
+    "suggested_timeline": "3-4 weeks"
+  },
+  {
+    "id": "ROADMAP-08",
+    "skill_area": "Live project / internship",
+    "why_it_matters": "Strong differentiator for all fresher roles",
+    "how_to_build": "Do 1 significant project (embedded/IoT/software) + seek a 2-3 month internship",
+    "suggested_timeline": "2-4 months"
+  }
+]

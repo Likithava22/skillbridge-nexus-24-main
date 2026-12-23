@@ -1,0 +1,22 @@
+[
+  {
+    "company": "Google",
+    "date": "Sep 2026",
+    "text": "Encourage students to practice distributed systems."
+  },
+  {
+    "company": "Nimbus Analytics",
+    "date": "Aug 2026",
+    "text": "Candidates are strong in modeling but weak in writing production-ready, tested SQL queries. Recommend more emphasis on query performance."
+  },
+  {
+    "company": "Loopline",
+    "date": "Jul 2026",
+    "text": "Frontend interns consistently under-expose to accessibility and design-system thinking. Suggest a UI Design module earlier in the curriculum."
+  },
+  {
+    "company": "Corestack",
+    "date": "Jun 2026",
+    "text": "Would like to see more students comfortable with basic cloud deployment before internship start, not just local dev."
+  }
+]

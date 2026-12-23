@@ -1,0 +1,11 @@
+[
+  {
+    "id": "pa1",
+    "programId": "p_test_1",
+    "applicantType": "student",
+    "applicantId": "s1",
+    "applicantName": "Ananya Rao",
+    "status": "applied",
+    "appliedAt": "23/9/2026"
+  }
+]

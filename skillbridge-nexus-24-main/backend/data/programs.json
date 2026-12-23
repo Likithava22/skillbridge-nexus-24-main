@@ -1,0 +1,56 @@
+[
+  {
+    "id": "p1",
+    "company": "Nimbus Analytics",
+    "title": "Applied Data Analytics Certification",
+    "type": "Certification / Training",
+    "audience": "student",
+    "duration": "4 weeks",
+    "description": "Hands-on certification covering SQL, pandas and dashboarding, capped with a graded project."
+  },
+  {
+    "id": "p2",
+    "company": "Loopline",
+    "title": "Frontend Mentorship Track",
+    "type": "Mentorship / Live Project",
+    "audience": "student",
+    "duration": "6 weeks",
+    "description": "Paired with a senior engineer to ship a real component to production."
+  },
+  {
+    "id": "p3",
+    "company": "Corestack",
+    "title": "Cloud Infrastructure FDP",
+    "type": "Faculty Development Program",
+    "audience": "faculty",
+    "duration": "1 week",
+    "description": "Hands-on faculty development program on cloud deployment, to help refresh lab curriculum."
+  },
+  {
+    "id": "p4",
+    "company": "Vertexa",
+    "title": "ML in Practice — Guest Lecture Series",
+    "type": "Workshop / Guest Lecture",
+    "audience": "faculty",
+    "duration": "2 days",
+    "description": "Industry guest lectures on applied ML, open to faculty for curriculum alignment."
+  },
+  {
+    "id": "p5",
+    "company": "Nimbus Analytics",
+    "title": "Industry-Academia Research Collaboration",
+    "type": "Consultancy / Research",
+    "audience": "faculty",
+    "duration": "Ongoing",
+    "description": "Joint research and consultancy opportunities on applied analytics problems."
+  },
+  {
+    "id": "p_test_1",
+    "company": "Google",
+    "title": "Deep Learning Workshop",
+    "type": "Certification / Training",
+    "audience": "student",
+    "duration": "4 weeks",
+    "description": "Hands-on learning program."
+  }
+]

@@ -1,0 +1,884 @@
+[
+  {
+    "id": "COL-ENG-001",
+    "name": "College of Engineering, Guindy (CEG)",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Engineering",
+    "type": "Constituent",
+    "affiliation": "Anna University constituent college"
+  },
+  {
+    "id": "COL-ENG-002",
+    "name": "Madras Institute of Technology (MIT)",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Engineering",
+    "type": "Constituent",
+    "affiliation": "Anna University constituent college"
+  },
+  {
+    "id": "COL-ENG-003",
+    "name": "St. Joseph's College of Engineering",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-004",
+    "name": "Rajalakshmi Engineering College",
+    "district": "Chengalpattu",
+    "city": "Chengalpattu",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-005",
+    "name": "Sri Sivasubramaniya Nadar (SSN) College of Engineering",
+    "district": "Chengalpattu",
+    "city": "Chengalpattu",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Kalavakkam; Anna University"
+  },
+  {
+    "id": "COL-ENG-006",
+    "name": "PSG College of Technology",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-007",
+    "name": "Kumaraguru College of Technology",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-008",
+    "name": "Coimbatore Institute of Technology",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-009",
+    "name": "Sri Krishna College of Engineering and Technology",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-010",
+    "name": "Thiagarajar College of Engineering",
+    "district": "Madurai",
+    "city": "Madurai",
+    "category": "Engineering",
+    "type": "Autonomous",
+    "affiliation": "Autonomous, affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-011",
+    "name": "National Institute of Technology (NIT) Trichy",
+    "district": "Tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Institute of National Importance (Central)"
+  },
+  {
+    "id": "COL-ENG-012",
+    "name": "K. Ramakrishnan College of Engineering",
+    "district": "Tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-013",
+    "name": "Government College of Engineering, Salem",
+    "district": "Salem",
+    "city": "Salem",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-014",
+    "name": "Sona College of Technology",
+    "district": "Salem",
+    "city": "Salem",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-015",
+    "name": "Kongu Engineering College",
+    "district": "Erode",
+    "city": "Erode",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Perundurai; Anna University"
+  },
+  {
+    "id": "COL-ENG-016",
+    "name": "Bannari Amman Institute of Technology",
+    "district": "Erode",
+    "city": "Erode",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Sathyamangalam; Anna University"
+  },
+  {
+    "id": "COL-ENG-017",
+    "name": "Government College of Engineering, Tirunelveli",
+    "district": "Tirunelveli",
+    "city": "Tirunelveli",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-018",
+    "name": "Francis Xavier Engineering College",
+    "district": "Tirunelveli",
+    "city": "Tirunelveli",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-019",
+    "name": "Mepco Schlenk Engineering College",
+    "district": "Virudhunagar",
+    "city": "Virudhunagar",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Sivakasi; Anna University"
+  },
+  {
+    "id": "COL-ENG-020",
+    "name": "Adhiyamaan College of Engineering",
+    "district": "Krishnagiri",
+    "city": "Krishnagiri",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Hosur; Anna University"
+  },
+  {
+    "id": "COL-ENG-021",
+    "name": "K.S.R. College of Engineering",
+    "district": "Namakkal",
+    "city": "Namakkal",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-022",
+    "name": "Paavai Engineering College",
+    "district": "Namakkal",
+    "city": "Namakkal",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-023",
+    "name": "PSNA College of Engineering and Technology",
+    "district": "Dindigul",
+    "city": "Dindigul",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-024",
+    "name": "PET Engineering College",
+    "district": "Thoothukudi",
+    "city": "Thoothukudi",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Anna University"
+  },
+  {
+    "id": "COL-ENG-025",
+    "name": "Vellore Engineering College campus (VIT)",
+    "district": "Vellore",
+    "city": "Vellore",
+    "category": "Engineering",
+    "type": "Affiliated",
+    "affiliation": "Deemed university, see Sheet 1"
+  },
+  {
+    "id": "COL-DMD-001",
+    "name": "SRM Institute of Science and Technology",
+    "district": "Chennai",
+    "city": "Kattankulathur",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-002",
+    "name": "Sathyabama Institute of Science and Technology",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-003",
+    "name": "Saveetha Institute of Medical and Technical Sciences",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-004",
+    "name": "Sri Ramachandra Institute of Higher Education and Research",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-005",
+    "name": "Bharath Institute of Higher Education and Research",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-006",
+    "name": "Hindustan Institute of Technology and Science",
+    "district": "Chennai",
+    "city": "Padur",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-007",
+    "name": "Vels Institute of Science, Technology & Advanced Studies (VISTAS)",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-008",
+    "name": "Dr. M.G.R. Educational and Research Institute",
+    "district": "Chennai",
+    "city": "Maduravoyal",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-009",
+    "name": "B.S. Abdur Rahman Crescent Institute of Science and Technology",
+    "district": "Chennai",
+    "city": "Vandalur",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-010",
+    "name": "Meenakshi Academy of Higher Education and Research (MAHER)",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-011",
+    "name": "Academy of Maritime Education and Training (AMET)",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-012",
+    "name": "Chettinad Academy of Research and Education (CARE)",
+    "district": "Chengalpattu",
+    "city": "Kelambakkam",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-013",
+    "name": "Vellore Institute of Technology (VIT)",
+    "district": "Vellore",
+    "city": "Vellore",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-014",
+    "name": "SASTRA Deemed University",
+    "district": "Thanjavur",
+    "city": "Thirumalaisamudram",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-015",
+    "name": "Periyar Maniammai Institute of Science & Technology",
+    "district": "Thanjavur",
+    "city": "Vallam",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-016",
+    "name": "PRIST Deemed University",
+    "district": "Thanjavur",
+    "city": "Vallam",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-017",
+    "name": "Amrita Vishwa Vidyapeetham (Coimbatore campus)",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-018",
+    "name": "Karunya Institute of Technology and Sciences",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-019",
+    "name": "Karpagam Academy of Higher Education",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-020",
+    "name": "Avinashilingam Institute for Home Science and Higher Education for Women",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-021",
+    "name": "Vinayaka Mission's Research Foundation",
+    "district": "Salem",
+    "city": "Salem",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-022",
+    "name": "Kalasalingam Academy of Research and Education",
+    "district": "Virudhunagar",
+    "city": "Krishnankoil",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-023",
+    "name": "Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya",
+    "district": "Kanchipuram",
+    "city": "Enathur",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-024",
+    "name": "Gandhigram Rural Institute",
+    "district": "Dindigul",
+    "city": "Gandhigram",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-025",
+    "name": "Noorul Islam Centre for Higher Education",
+    "district": "Kanyakumari",
+    "city": "Kumaracoil",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-DMD-026",
+    "name": "Chennai Mathematical Institute",
+    "district": "Chengalpattu",
+    "city": "Siruseri",
+    "category": "Deemed University",
+    "type": "Deemed",
+    "affiliation": "UGC Deemed to be University"
+  },
+  {
+    "id": "COL-ASC-001",
+    "name": "Loyola College",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Arts & Science",
+    "type": "Autonomous",
+    "affiliation": "Autonomous, affiliated to University of Madras"
+  },
+  {
+    "id": "COL-ASC-002",
+    "name": "Madras Christian College",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Tambaram; affiliated to University of Madras"
+  },
+  {
+    "id": "COL-ASC-003",
+    "name": "Presidency College",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Arts & Science",
+    "type": "Government",
+    "affiliation": "Government; affiliated to University of Madras"
+  },
+  {
+    "id": "COL-ASC-004",
+    "name": "Stella Maris College (Women)",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to University of Madras"
+  },
+  {
+    "id": "COL-ASC-005",
+    "name": "Pachaiyappa's College",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Arts & Science",
+    "type": "Government",
+    "affiliation": "Government; affiliated to University of Madras"
+  },
+  {
+    "id": "COL-ASC-006",
+    "name": "Women's Christian College",
+    "district": "Chennai",
+    "city": "Chennai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to University of Madras"
+  },
+  {
+    "id": "COL-ASC-007",
+    "name": "PSG College of Arts & Science",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathiar University"
+  },
+  {
+    "id": "COL-ASC-008",
+    "name": "Government Arts College",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathiar University"
+  },
+  {
+    "id": "COL-ASC-009",
+    "name": "Nirmala College for Women",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathiar University"
+  },
+  {
+    "id": "COL-ASC-010",
+    "name": "PSGR Krishnammal College for Women",
+    "district": "Coimbatore",
+    "city": "Coimbatore",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathiar University"
+  },
+  {
+    "id": "COL-ASC-011",
+    "name": "American College",
+    "district": "Madurai",
+    "city": "Madurai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Madurai Kamaraj University"
+  },
+  {
+    "id": "COL-ASC-012",
+    "name": "Madura College",
+    "district": "Madurai",
+    "city": "Madurai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Madurai Kamaraj University"
+  },
+  {
+    "id": "COL-ASC-013",
+    "name": "Lady Doak College (Women)",
+    "district": "Madurai",
+    "city": "Madurai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Madurai Kamaraj University"
+  },
+  {
+    "id": "COL-ASC-014",
+    "name": "Thiagarajar College",
+    "district": "Madurai",
+    "city": "Madurai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Madurai Kamaraj University"
+  },
+  {
+    "id": "COL-ASC-015",
+    "name": "St. Joseph's College",
+    "district": "Tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathidasan University"
+  },
+  {
+    "id": "COL-ASC-016",
+    "name": "Bishop Heber College",
+    "district": "Tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathidasan University"
+  },
+  {
+    "id": "COL-ASC-017",
+    "name": "National College",
+    "district": "Tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathidasan University"
+  },
+  {
+    "id": "COL-ASC-018",
+    "name": "Holy Cross College (Women)",
+    "district": "Tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathidasan University"
+  },
+  {
+    "id": "COL-ASC-019",
+    "name": "St. Xavier's College",
+    "district": "Tirunelveli",
+    "city": "Tirunelveli",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Palayamkottai; Manonmaniam Sundaranar University"
+  },
+  {
+    "id": "COL-ASC-020",
+    "name": "Sarah Tucker College (Women)",
+    "district": "Tirunelveli",
+    "city": "Tirunelveli",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Manonmaniam Sundaranar University"
+  },
+  {
+    "id": "COL-ASC-021",
+    "name": "Sri Parasakthi College for Women",
+    "district": "Tirunelveli",
+    "city": "Tirunelveli",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Manonmaniam Sundaranar University"
+  },
+  {
+    "id": "COL-ASC-022",
+    "name": "Government Arts College",
+    "district": "Salem",
+    "city": "Salem",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Periyar University"
+  },
+  {
+    "id": "COL-ASC-023",
+    "name": "Vivekanandha College of Arts and Sciences (Women)",
+    "district": "Salem",
+    "city": "Salem",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Periyar University"
+  },
+  {
+    "id": "COL-ASC-024",
+    "name": "A.V.C. College (Autonomous)",
+    "district": "Thanjavur",
+    "city": "Thanjavur",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Mannampandal; Bharathidasan University"
+  },
+  {
+    "id": "COL-ASC-025",
+    "name": "Scott Christian College",
+    "district": "Kanyakumari",
+    "city": "Kanyakumari",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Nagercoil; Manonmaniam Sundaranar University"
+  },
+  {
+    "id": "COL-ASC-026",
+    "name": "Nesamony Memorial Christian College",
+    "district": "Kanyakumari",
+    "city": "Kanyakumari",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Marthandam"
+  },
+  {
+    "id": "COL-ASC-027",
+    "name": "Kongunadu Arts and Science College",
+    "district": "Erode",
+    "city": "Erode",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathiar University"
+  },
+  {
+    "id": "COL-ASC-028",
+    "name": "Nandha Arts and Science College",
+    "district": "Erode",
+    "city": "Erode",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathiar University"
+  },
+  {
+    "id": "COL-ASC-029",
+    "name": "Voorhees College",
+    "district": "Vellore",
+    "city": "Vellore",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Thiruvalluvar University"
+  },
+  {
+    "id": "COL-ASC-030",
+    "name": "Auxilium College (Women)",
+    "district": "Vellore",
+    "city": "Vellore",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Katpadi; Thiruvalluvar University"
+  },
+  {
+    "id": "COL-ASC-031",
+    "name": "Vivekanandha College of Arts and Sciences",
+    "district": "Namakkal",
+    "city": "Namakkal",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Periyar University"
+  },
+  {
+    "id": "COL-ASC-032",
+    "name": "Alagappa Government Arts College",
+    "district": "Sivaganga",
+    "city": "Sivaganga",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Karaikudi; Alagappa University"
+  },
+  {
+    "id": "COL-ASC-033",
+    "name": "V.O. Chidambaram College",
+    "district": "Thoothukudi",
+    "city": "Thoothukudi",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Manonmaniam Sundaranar University"
+  },
+  {
+    "id": "COL-ASC-034",
+    "name": "St. Mary's College (Women)",
+    "district": "Thoothukudi",
+    "city": "Thoothukudi",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Manonmaniam Sundaranar University"
+  },
+  {
+    "id": "COL-ASC-035",
+    "name": "Ayya Nadar Janaki Ammal College",
+    "district": "Virudhunagar",
+    "city": "Virudhunagar",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Sivakasi; Madurai Kamaraj University"
+  },
+  {
+    "id": "COL-ASC-036",
+    "name": "V.H.N. Senthikumara Nadar College",
+    "district": "Virudhunagar",
+    "city": "Virudhunagar",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Virudhunagar"
+  },
+  {
+    "id": "COL-ASC-037",
+    "name": "J.J. College of Arts and Science",
+    "district": "Karur",
+    "city": "Karur",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathidasan University"
+  },
+  {
+    "id": "COL-ASC-038",
+    "name": "Government Arts College",
+    "district": "Cuddalore",
+    "city": "Cuddalore",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Thiruvalluvar University"
+  },
+  {
+    "id": "COL-ASC-039",
+    "name": "Government Arts College",
+    "district": "Dharmapuri",
+    "city": "Dharmapuri",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Periyar University"
+  },
+  {
+    "id": "COL-ASC-040",
+    "name": "Adhiyamaan College of Arts and Science",
+    "district": "Krishnagiri",
+    "city": "Krishnagiri",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Hosur"
+  },
+  {
+    "id": "COL-ASC-041",
+    "name": "Government Arts College",
+    "district": "Ramanathapuram",
+    "city": "Ramanathapuram",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Madurai Kamaraj University"
+  },
+  {
+    "id": "COL-ASC-042",
+    "name": "Government Arts College",
+    "district": "Pudukkottai",
+    "city": "Pudukkottai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Affiliated to Bharathidasan University"
+  },
+  {
+    "id": "COL-ASC-043",
+    "name": "Devanga Arts College",
+    "district": "Theni",
+    "city": "Theni",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Aruppukottai Road; Madurai Kamaraj University"
+  },
+  {
+    "id": "COL-ASC-044",
+    "name": "Kongu Arts and Science College",
+    "district": "Tiruppur",
+    "city": "Tiruppur",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Erode Rd; Bharathiar University"
+  },
+  {
+    "id": "COL-ASC-045",
+    "name": "E.G.S. Pillay Arts and Science College",
+    "district": "Nagapattinam",
+    "city": "Nagapattinam",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Nagapattinam; Bharathidasan University"
+  },
+  {
+    "id": "COL-ASC-046",
+    "name": "Government Arts College",
+    "district": "Nilgiris",
+    "city": "Nilgiris",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Udhagamandalam (Ooty); Bharathiar University"
+  },
+  {
+    "id": "COL-ASC-047",
+    "name": "Adhiparasakthi College of Arts and Science",
+    "district": "Tiruvannamalai",
+    "city": "Tiruvannamalai",
+    "category": "Arts & Science",
+    "type": "Affiliated",
+    "affiliation": "Kalavai area"
+  }
+]
